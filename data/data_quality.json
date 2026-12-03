@@ -1,16 +1,26 @@
 {
-  "run_time": "2026-12-02 11:38 IST",
-  "most_recent_bar": "2026-12-02",
+  "run_time": "2026-12-03 15:09 IST",
+  "most_recent_bar": "2026-12-03",
   "total_stocks": 232,
-  "ok_stocks": 421,
+  "ok_stocks": 419,
   "missing_count": 0,
-  "nodata_count": 1,
+  "nodata_count": 3,
   "stale_count": 0,
   "missing": [],
   "nodata": [
     {
+      "stock": "JIOFIN",
+      "sector": "Financial Services Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
       "stock": "JBCHEPHARM",
       "sector": "Pharma Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
+      "stock": "JIOFIN",
+      "sector": "Service Sector Index",
       "reason": "Insufficient bars (<10)"
     }
   ],
@@ -49,7 +59,7 @@
       "total": 15
     },
     "Financial Services Index": {
-      "ok": 20,
+      "ok": 19,
       "total": 20
     },
     "Healthcare Index": {
@@ -101,7 +111,7 @@
       "total": 10
     },
     "Service Sector Index": {
-      "ok": 30,
+      "ok": 29,
       "total": 30
     }
   }
