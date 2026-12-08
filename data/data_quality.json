@@ -1,13 +1,18 @@
 {
-  "run_time": "2026-12-08 23:40 IST",
+  "run_time": "2026-12-08 23:57 IST",
   "most_recent_bar": "2026-12-07",
   "total_stocks": 232,
-  "ok_stocks": 421,
+  "ok_stocks": 420,
   "missing_count": 0,
-  "nodata_count": 1,
+  "nodata_count": 2,
   "stale_count": 0,
   "missing": [],
   "nodata": [
+    {
+      "stock": "LICHSGFIN",
+      "sector": "Financial Services Index",
+      "reason": "Insufficient bars (<10)"
+    },
     {
       "stock": "JBCHEPHARM",
       "sector": "Pharma Index",
@@ -49,7 +54,7 @@
       "total": 15
     },
     "Financial Services Index": {
-      "ok": 20,
+      "ok": 19,
       "total": 20
     },
     "Healthcare Index": {
