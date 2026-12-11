@@ -1,13 +1,18 @@
 {
-  "run_time": "2026-12-10 03:58 IST",
-  "most_recent_bar": "2026-12-10",
+  "run_time": "2026-12-11 06:00 IST",
+  "most_recent_bar": "2026-12-11",
   "total_stocks": 232,
-  "ok_stocks": 421,
+  "ok_stocks": 420,
   "missing_count": 0,
-  "nodata_count": 1,
+  "nodata_count": 2,
   "stale_count": 0,
   "missing": [],
   "nodata": [
+    {
+      "stock": "HYUNDAI",
+      "sector": "MNC Index",
+      "reason": "Insufficient bars (<10)"
+    },
     {
       "stock": "JBCHEPHARM",
       "sector": "Pharma Index",
@@ -65,7 +70,7 @@
       "total": 30
     },
     "MNC Index": {
-      "ok": 30,
+      "ok": 29,
       "total": 30
     },
     "Media Index": {
