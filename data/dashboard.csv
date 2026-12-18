@@ -1,23 +1,23 @@
 Sector,20MA,50MA,200MA,RSI>50,WeeklyReturn,StocksOK,StocksTotal,EdgeScore,Rank,RelativeEdge,Status,DataWarning
-Healthcare Index,90.0,100.0,90.0,90.0,75.0,20,20,89.0,1,42.85,Strong,OK
-Pharma Index,80.0,90.0,85.0,80.0,60.0,19,20,79.25,2,33.1,Strong,WARNING
-Realty Index,50.0,90.0,90.0,40.0,50.0,10,10,66.0,3,19.85,Strong,OK
-Pvt Bank Index,60.0,80.0,80.0,60.0,30.0,10,10,63.0,4,16.85,Strong,OK
-Service Sector Index,43.33,80.0,76.67,56.67,40.0,30,30,61.0,5,14.85,Strong,OK
-Consumption Index,40.0,83.33,70.0,46.67,43.33,30,30,58.17,6,12.02,Moderate,OK
-Auto Index,53.33,66.67,73.33,46.67,40.0,15,15,57.0,7,10.85,Moderate,OK
-Bank Index,42.86,78.57,78.57,42.86,21.43,14,14,54.64,8,8.49,Moderate,OK
-Infrastructure Index,36.67,56.67,53.33,43.33,43.33,30,30,47.5,9,1.35,Moderate,OK
-FMCG index,40.0,80.0,46.67,26.67,33.33,15,15,45.67,10,-0.48,Moderate,OK
-Financial Services Index,25.0,60.0,60.0,35.0,30.0,20,20,43.75,11,-2.4,Moderate,OK
-Oil & Gas Index,40.0,53.33,53.33,46.67,20.0,15,15,43.33,12,-2.82,Moderate,OK
-MNC Index,43.33,53.33,40.0,43.33,30.0,30,30,41.83,13,-4.32,Moderate,OK
-IT Index,20.0,50.0,70.0,40.0,10.0,10,10,40.5,14,-5.65,Moderate,OK
-Energy Index,40.0,45.0,30.0,42.5,32.5,40,40,37.5,15,-8.65,Weak,OK
-Consumer Durables Index,20.0,60.0,33.33,40.0,20.0,15,15,35.33,16,-10.82,Weak,OK
-PSU Bank Index,8.33,66.67,58.33,16.67,0.0,12,12,32.5,17,-13.65,Weak,OK
-Media Index,20.0,30.0,50.0,20.0,30.0,10,10,31.5,18,-14.65,Weak,OK
-PSE Index,25.0,45.0,30.0,30.0,20.0,20,20,30.25,19,-15.9,Weak,OK
-Commodities Index,16.67,40.0,23.33,23.33,16.67,30,30,24.33,20,-21.82,Weak,OK
-CPSE Index,18.18,36.36,9.09,18.18,18.18,11,11,19.54,21,-26.61,No Edge,OK
-Metal Index,6.67,26.67,13.33,13.33,6.67,15,15,13.67,22,-32.48,No Edge,OK
+Healthcare Index,85.0,100.0,100.0,90.0,80.0,20,20,91.75,1,46.81,Strong,OK
+Pharma Index,80.0,95.0,95.0,80.0,75.0,19,20,85.75,2,40.81,Strong,WARNING
+Pvt Bank Index,50.0,80.0,80.0,60.0,30.0,10,10,61.5,3,16.56,Strong,OK
+Bank Index,35.71,92.86,85.71,42.86,21.43,14,14,58.21,4,13.27,Moderate,OK
+Service Sector Index,43.33,76.67,76.67,36.67,23.33,30,30,53.0,5,8.06,Moderate,OK
+Consumption Index,40.0,83.33,70.0,26.67,23.33,30,30,50.17,6,5.23,Moderate,OK
+Auto Index,40.0,73.33,66.67,33.33,20.0,15,15,48.0,7,3.06,Moderate,OK
+Realty Index,10.0,90.0,90.0,0.0,20.0,10,10,46.0,8,1.06,Moderate,OK
+FMCG index,40.0,86.67,46.67,20.0,26.67,15,15,44.34,9,-0.6,Moderate,OK
+Oil & Gas Index,46.67,53.33,53.33,46.67,20.0,15,15,44.33,10,-0.61,Moderate,OK
+IT Index,30.0,50.0,70.0,30.0,20.0,10,10,42.0,11,-2.94,Moderate,OK
+MNC Index,46.67,56.67,40.0,36.67,26.67,30,30,41.0,12,-3.94,Moderate,OK
+PSU Bank Index,25.0,75.0,75.0,16.67,0.0,12,12,40.83,13,-4.11,Moderate,OK
+Financial Services Index,25.0,65.0,60.0,20.0,15.0,20,20,38.75,14,-6.19,Weak,OK
+Infrastructure Index,30.0,53.33,50.0,23.33,16.67,30,30,35.67,15,-9.27,Weak,OK
+Consumer Durables Index,20.0,53.33,33.33,26.67,40.0,15,15,35.33,16,-9.61,Weak,OK
+Energy Index,40.0,45.0,30.0,30.0,32.5,40,40,35.0,17,-9.94,Weak,OK
+Metal Index,40.0,26.67,13.33,26.67,53.33,15,15,30.67,18,-14.27,Weak,OK
+PSE Index,30.0,45.0,30.0,25.0,20.0,20,20,30.0,19,-14.94,Weak,OK
+Commodities Index,33.33,40.0,23.33,20.0,20.0,30,30,26.83,20,-18.11,Weak,OK
+Media Index,20.0,10.0,50.0,20.0,20.0,10,10,25.5,21,-19.44,Weak,OK
+CPSE Index,36.36,36.36,9.09,9.09,36.36,11,11,24.09,22,-20.85,Weak,OK
