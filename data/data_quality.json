@@ -1,16 +1,46 @@
 {
-  "run_time": "2026-12-18 17:46 IST",
+  "run_time": "2026-12-18 18:00 IST",
   "most_recent_bar": "2026-12-18",
   "total_stocks": 232,
-  "ok_stocks": 421,
+  "ok_stocks": 415,
   "missing_count": 0,
-  "nodata_count": 1,
+  "nodata_count": 7,
   "stale_count": 0,
   "missing": [],
   "nodata": [
     {
+      "stock": "NTPC",
+      "sector": "CPSE Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
+      "stock": "NTPC",
+      "sector": "Commodities Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
+      "stock": "NTPC",
+      "sector": "Energy Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
+      "stock": "NTPC",
+      "sector": "Infrastructure Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
+      "stock": "NTPC",
+      "sector": "PSE Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
       "stock": "JBCHEPHARM",
       "sector": "Pharma Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
+      "stock": "NTPC",
+      "sector": "Service Sector Index",
       "reason": "Insufficient bars (<10)"
     }
   ],
@@ -25,11 +55,11 @@
       "total": 14
     },
     "CPSE Index": {
-      "ok": 11,
+      "ok": 10,
       "total": 11
     },
     "Commodities Index": {
-      "ok": 30,
+      "ok": 29,
       "total": 30
     },
     "Consumer Durables Index": {
@@ -41,7 +71,7 @@
       "total": 30
     },
     "Energy Index": {
-      "ok": 40,
+      "ok": 39,
       "total": 40
     },
     "FMCG index": {
@@ -61,7 +91,7 @@
       "total": 10
     },
     "Infrastructure Index": {
-      "ok": 30,
+      "ok": 29,
       "total": 30
     },
     "MNC Index": {
@@ -81,7 +111,7 @@
       "total": 15
     },
     "PSE Index": {
-      "ok": 20,
+      "ok": 19,
       "total": 20
     },
     "PSU Bank Index": {
@@ -101,7 +131,7 @@
       "total": 10
     },
     "Service Sector Index": {
-      "ok": 30,
+      "ok": 29,
       "total": 30
     }
   }
