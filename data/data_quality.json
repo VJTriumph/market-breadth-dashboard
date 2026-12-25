@@ -1,13 +1,18 @@
 {
-  "run_time": "2026-12-25 18:53 IST",
+  "run_time": "2026-12-25 19:14 IST",
   "most_recent_bar": "2026-12-24",
   "total_stocks": 232,
-  "ok_stocks": 421,
+  "ok_stocks": 420,
   "missing_count": 0,
-  "nodata_count": 1,
+  "nodata_count": 2,
   "stale_count": 0,
   "missing": [],
   "nodata": [
+    {
+      "stock": "SAREGAMA",
+      "sector": "Media Index",
+      "reason": "Insufficient bars (<10)"
+    },
     {
       "stock": "JBCHEPHARM",
       "sector": "Pharma Index",
@@ -69,7 +74,7 @@
       "total": 30
     },
     "Media Index": {
-      "ok": 10,
+      "ok": 9,
       "total": 10
     },
     "Metal Index": {
