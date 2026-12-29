@@ -296,13 +296,13 @@ const dashboardData = [
     "p200": 50.0,
     "prsi": 25.0,
     "pweek": 0.0,
-    "stocks_ok": 20,
+    "stocks_ok": 19,
     "stocks_total": 20,
     "edge": 32.0,
     "rank": 11,
     "relative": -1.54,
     "status": "Weak",
-    "data_warning": "OK"
+    "data_warning": "WARNING"
   },
   {
     "sector": "Energy Index",
@@ -471,15 +471,20 @@ const dashboardData = [
   }
 ]
 const qualityData = {
-  "run_time": "2026-12-29 20:15 IST",
+  "run_time": "2026-12-29 20:39 IST",
   "most_recent_bar": "2026-12-28",
   "total_stocks": 232,
-  "ok_stocks": 421,
+  "ok_stocks": 420,
   "missing_count": 0,
-  "nodata_count": 1,
+  "nodata_count": 2,
   "stale_count": 0,
   "missing": [],
   "nodata": [
+    {
+      "stock": "SBICARD",
+      "sector": "Financial Services Index",
+      "reason": "Insufficient bars (<10)"
+    },
     {
       "stock": "JBCHEPHARM",
       "sector": "Pharma Index",
@@ -521,7 +526,7 @@ const qualityData = {
       "total": 15
     },
     "Financial Services Index": {
-      "ok": 20,
+      "ok": 19,
       "total": 20
     },
     "Healthcare Index": {
