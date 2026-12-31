@@ -1,23 +1,13 @@
 {
-  "run_time": "2026-12-31 20:02 IST",
+  "run_time": "2026-12-31 20:26 IST",
   "most_recent_bar": "2026-12-30",
   "total_stocks": 232,
-  "ok_stocks": 419,
+  "ok_stocks": 421,
   "missing_count": 0,
-  "nodata_count": 3,
+  "nodata_count": 1,
   "stale_count": 0,
   "missing": [],
   "nodata": [
-    {
-      "stock": "ENRIN",
-      "sector": "Energy Index",
-      "reason": "Insufficient bars (<10)"
-    },
-    {
-      "stock": "ENRIN",
-      "sector": "MNC Index",
-      "reason": "Insufficient bars (<10)"
-    },
     {
       "stock": "JBCHEPHARM",
       "sector": "Pharma Index",
@@ -51,7 +41,7 @@
       "total": 30
     },
     "Energy Index": {
-      "ok": 39,
+      "ok": 40,
       "total": 40
     },
     "FMCG index": {
@@ -75,7 +65,7 @@
       "total": 30
     },
     "MNC Index": {
-      "ok": 29,
+      "ok": 30,
       "total": 30
     },
     "Media Index": {
