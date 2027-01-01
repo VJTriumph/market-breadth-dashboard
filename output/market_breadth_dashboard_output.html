@@ -221,13 +221,13 @@ const dashboardData = [
     "p200": 70.0,
     "prsi": 33.33,
     "pweek": 23.33,
-    "stocks_ok": 30,
+    "stocks_ok": 29,
     "stocks_total": 30,
     "edge": 46.67,
     "rank": 6,
     "relative": 11.63,
     "status": "Moderate",
-    "data_warning": "OK"
+    "data_warning": "WARNING"
   },
   {
     "sector": "Consumption Index",
@@ -266,13 +266,13 @@ const dashboardData = [
     "p200": 55.0,
     "prsi": 25.0,
     "pweek": 25.0,
-    "stocks_ok": 20,
+    "stocks_ok": 19,
     "stocks_total": 20,
     "edge": 37.75,
     "rank": 9,
     "relative": 2.71,
     "status": "Weak",
-    "data_warning": "OK"
+    "data_warning": "WARNING"
   },
   {
     "sector": "Infrastructure Index",
@@ -471,18 +471,28 @@ const dashboardData = [
   }
 ]
 const qualityData = {
-  "run_time": "2027-01-01 20:11 IST",
+  "run_time": "2027-01-01 20:42 IST",
   "most_recent_bar": "2026-12-31",
   "total_stocks": 232,
-  "ok_stocks": 421,
+  "ok_stocks": 419,
   "missing_count": 0,
-  "nodata_count": 1,
+  "nodata_count": 3,
   "stale_count": 0,
   "missing": [],
   "nodata": [
     {
+      "stock": "SHRIRAMFIN",
+      "sector": "Financial Services Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
       "stock": "JBCHEPHARM",
       "sector": "Pharma Index",
+      "reason": "Insufficient bars (<10)"
+    },
+    {
+      "stock": "SHRIRAMFIN",
+      "sector": "Service Sector Index",
       "reason": "Insufficient bars (<10)"
     }
   ],
@@ -521,7 +531,7 @@ const qualityData = {
       "total": 15
     },
     "Financial Services Index": {
-      "ok": 20,
+      "ok": 19,
       "total": 20
     },
     "Healthcare Index": {
@@ -573,7 +583,7 @@ const qualityData = {
       "total": 10
     },
     "Service Sector Index": {
-      "ok": 30,
+      "ok": 29,
       "total": 30
     }
   }
